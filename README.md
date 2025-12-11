@@ -1,4 +1,4 @@
-# Paradise Nursery Shopping Application
+#Garden Haven Shopping Application
 
 A responsive, multi-page React application for browsing and purchasing houseplants, built with React, Redux Toolkit, and React Router.
 
